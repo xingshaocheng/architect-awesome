@@ -1569,6 +1569,7 @@ MyISAM 是非聚集，InnoDB 是聚集
 * [《上传文件漏洞原理及防范》](https://coderxing.gitbooks.io/architecture-evolution/di-san-pian-ff1a-bu-luo/641-web-an-quan-fang-fan/6414-shang-chuan-wen-jian-guo-lv.html)
 
 ### 漏洞扫描工具
+* [cisa-kev-nvd-cve-vulnerability-mcp](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Open-source MCP server for checking CISA Known Exploited Vulnerabilities and NVD CVE records.
 * [《DVWA》](https://coderxing.gitbooks.io/architecture-evolution/di-san-pian-ff1a-bu-luo/6421-dvwa.html)
 * [W3af](https://coderxing.gitbooks.io/architecture-evolution/di-san-pian-ff1a-bu-luo/w3af.html)
 * [OpenVAS详解](https://blog.csdn.net/xygg0801/article/details/53610640)
