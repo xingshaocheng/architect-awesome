@@ -744,12 +744,12 @@ TODO
 
 ## 设计模式的六大原则
 * [《设计模式的六大原则》](https://blog.csdn.net/q291611265/article/details/48465113)
-	* 开闭原则：对扩展开放,对修改关闭，多使用抽象类和接口。
-	* 里氏替换原则：基类可以被子类替换，使用抽象类继承,不使用具体类继承。
-	* 依赖倒转原则：要依赖于抽象,不要依赖于具体，针对接口编程,不针对实现编程。
-	* 接口隔离原则：使用多个隔离的接口,比使用单个接口好，建立最小的接口。
+	* 开闭原则：对扩展开放，对修改关闭，多使用抽象类和接口。
+	* 里氏替换原则：基类可以被子类替换，使用抽象类继承，不使用具体类继承。
+	* 依赖倒转原则：要依赖于抽象，不要依赖于具体，针对接口编程，不针对实现编程。
+	* 接口隔离原则：使用多个隔离的接口，比使用单个接口好，建立最小的接口。
 	* 迪米特法则：一个软件实体应当尽可能少地与其他实体发生相互作用，通过中间类建立联系。
-	* 合成复用原则：尽量使用合成/聚合,而不是使用继承。
+	* 合成复用原则：尽量使用合成/聚合，而不是使用继承。
 
 ## 23种常见设计模式
 * [《设计模式》](http://www.runoob.com/design-pattern/design-pattern-tutorial.html)
@@ -1019,7 +1019,7 @@ APM —  Application Performance Management
 #### 架构原理
 * [《TOMCAT原理详解及请求过程》](https://www.cnblogs.com/hggen/p/6264475.html)
 * [《Tomcat服务器原理详解》](https://www.cnblogs.com/crazylqy/p/4706223.html)
-* [《Tomcat 系统架构与设计模式,第 1 部分: 工作原理》](https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/)
+* [《Tomcat 系统架构与设计模式，第 1 部分: 工作原理》](https://www.ibm.com/developerworks/cn/java/j-lo-tomcat1/)
 
 * [《四张图带你了解Tomcat系统架构》](https://blog.csdn.net/xlgen157387/article/details/79006434)
 
@@ -1414,7 +1414,7 @@ MyISAM 是非聚集，InnoDB 是聚集
 
 * [《复合索引的优点和注意事项》](https://www.cnblogs.com/summer0space/p/7247778.html)
 	* 文中有一处错误：
-	> 对于复合索引,在查询使用时,最好将条件顺序按找索引的顺序,这样效率最高; select * from table1 where col1=A AND col2=B AND col3=D 如果使用 where col2=B AND col1=A 或者 where col2=B 将不会使用索引
+	> 对于复合索引，在查询使用时，最好将条件顺序按找索引的顺序，这样效率最高；select * from table1 where col1=A AND col2=B AND col3=D 如果使用 where col2=B AND col1=A 或者 where col2=B 将不会使用索引
 	* 原文中提到索引是按照“col1，col2，col3”的顺序创建的，而mysql在按照最左前缀的索引匹配原则，且会自动优化 where 条件的顺序，当条件中只有 col2=B AND col1=A 时，会自动转化为 col1=A AND col2=B，所以依然会使用索引。
 	
 * [《MySQL查询where条件的顺序对查询效率的影响》](https://www.cnblogs.com/acode/p/7489258.html)
@@ -1525,7 +1525,7 @@ MyISAM 是非聚集，InnoDB 是聚集
 
 ## Hadoop
 
-* [《用通俗易懂的话说下hadoop是什么,能做什么》](https://blog.csdn.net/houbin0912/article/details/72967178)
+* [《用通俗易懂的话说下hadoop是什么，能做什么》](https://blog.csdn.net/houbin0912/article/details/72967178)
 * [《史上最详细的Hadoop环境搭建》](http://gitbook.cn/books/5954c9600326c7705af8a92a/index.html)
 
 ### HDFS
@@ -1870,7 +1870,7 @@ Java、Spring、Dubbo 优雅关闭方式。
 * [《分库分表需要考虑的问题及方案》](https://www.jianshu.com/p/32b3e91aa22c)
 	* 中间件： 轻量级：sharding-jdbc、TSharding；重量级：Atlas、MyCAT、Vitess等。
 	* 问题：事务、Join、迁移、扩容、ID、分页等。
-	* 事务补偿：对数据进行对帐检查;基于日志进行比对;定期同标准数据来源进行同步等。
+	* 事务补偿：对数据进行对帐检查；基于日志进行比对；定期同标准数据来源进行同步等。
 	* 分库策略：数值范围；取模；日期等。
 	* 分库数量：通常 MySQL 单库 5千万条、Oracle 单库一亿条需要分库。 
 
